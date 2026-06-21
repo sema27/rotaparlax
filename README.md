@@ -1,20 +1,140 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Rota Parlax World Turizm
 
-# Run and deploy your AI Studio app
+Rota Parlax World Turizm için hazırlanmış modern, responsive ve SEO uyumlu turizm web sitesi.
 
-This contains everything you need to run your app locally.
+Site; Sakarya çıkışlı günübirlik ve konaklamalı turları listelemek, tur detaylarını göstermek, kullanıcıların filtreleme yapmasını sağlamak ve WhatsApp üzerinden hızlı rezervasyon/teklif talebi almak için geliştirilmiştir.
 
-View your app in AI Studio: https://ai.studio/apps/3064ed67-2355-46a9-abe8-edb1f692f3a3
+## Özellikler
 
-## Run Locally
+- Modern React + Vite altyapısı
+- Responsive tasarım
+- Tur listeleme ve detay modalı
+- Gelişmiş filtreleme paneli
+- Popüler destinasyonlar bölümü
+- Hakkımızda ve iletişim sayfaları
+- WhatsApp yönlendirmeli iletişim ve teklif formları
+- SEO meta etiketleri
+- Open Graph ve Twitter kart desteği
+- Sitemap, robots.txt ve manifest dosyaları
+- Vercel deployment uyumu
 
-**Prerequisites:**  Node.js
+## Kullanılan Teknolojiler
 
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Motion
+- Lucide React
+- Vercel
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Proje Yapısı
+
+```txt
+.
+├── public/
+│   ├── tours/
+│   ├── favicon.svg
+│   ├── og-image.svg
+│   ├── robots.txt
+│   ├── sitemap.xml
+│   └── site.webmanifest
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── index.css
+│   └── types.ts
+├── index.html
+├── package.json
+├── vite.config.ts
+├── vercel.json
+└── tsconfig.json
+```
+
+## Kurulum
+
+Projeyi bilgisayarına klonla:
+
+```bash
+git clone REPO_URL
+cd rotaparlax
+```
+
+Bağımlılıkları yükle:
+
+```bash
+npm install
+```
+
+Geliştirme sunucusunu başlat:
+
+```bash
+npm run dev
+```
+
+Tarayıcıda aç:
+
+```txt
+http://localhost:3000
+```
+
+## Build Alma
+
+Projeyi production için derlemek:
+
+```bash
+npm run build
+```
+
+Derlenen dosyalar `dist/` klasörüne oluşturulur.
+
+Production build’i lokal olarak önizlemek:
+
+```bash
+npm run preview
+```
+
+## Kontrol / Lint
+
+TypeScript kontrolü için:
+
+```bash
+npm run lint
+```
+
+## Ortam Değişkenleri
+
+Projede `.env.example` dosyası bulunmaktadır.
+
+Gerekirse `.env.local` dosyası oluşturup aşağıdaki değişkenleri tanımlayabilirsiniz:
+
+```env
+GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+APP_URL="https://www.rotaparlax.com"
+```
+
+Not: Mevcut web sitesi temel işleyişinde WhatsApp yönlendirmeleri kullanmaktadır. Gemini API anahtarı yalnızca ilgili AI özellikleri aktif kullanılacaksa gereklidir.
+
+## Deploy
+
+Bu proje Vercel ile deploy edilmeye uygundur.
+
+Vercel üzerinden deploy etmek için:
+
+1. Projeyi GitHub reposuna yükleyin.
+2. Vercel hesabınızdan yeni proje oluşturun.
+3. GitHub reposunu seçip bağlayın.
+4. Framework olarak Vite otomatik algılanacaktır.
+5. Deploy işlemini başlatın.
+
+## Canlı Site
+
+```txt
+https://www.rotaparlax.com
+```
+
+## Lisans
+
+Bu proje Rota Parlax World Turizm için özel olarak hazırlanmıştır. İzinsiz ticari kullanım veya kopyalama yapılamaz.
