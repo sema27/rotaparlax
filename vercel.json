@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!sitemap.xml|robots.txt|favicon.svg|apple-touch-icon.svg|site.webmanifest|og-image.svg|assets/|tours/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

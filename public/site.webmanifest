@@ -1,0 +1,26 @@
+{
+  "name": "Rota Parlax World Turizm",
+  "short_name": "Rota Parlax",
+  "description": "Sakarya çıkışlı günübirlik ve konaklamalı tur programları.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "lang": "tr-TR",
+  "dir": "ltr",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f59e0b",
+  "categories": ["travel", "tourism"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml"
+    }
+  ]
+}

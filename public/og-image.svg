@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#18181b"/>
+  <rect x="60" y="60" width="1080" height="510" rx="36" fill="#ffffff"/>
+  <circle cx="210" cy="315" r="92" fill="none" stroke="#18181b" stroke-width="14"/>
+  <circle cx="210" cy="315" r="58" fill="none" stroke="#18181b" stroke-width="10"/>
+  <path d="M210 190l14 100h-28l14-100Z" fill="#18181b"/>
+  <path d="M210 440l-14-100h28l-14 100Z" fill="#18181b"/>
+  <path d="M85 315l100-14v28L85 315Z" fill="#18181b"/>
+  <path d="M335 315l-100 14v-28l100 14Z" fill="#18181b"/>
+  <path d="M160 355c28 9 59 4 83-14 20-15 37-36 53-66 6-10 21-6 21 6 0 8-3 15-8 21-20 31-46 57-78 75-34 20-77 23-113 12-9-3-11-14-3-20 7-5 21-6 45-14Z" fill="#2ea8c7"/>
+  <circle cx="210" cy="315" r="16" fill="#f59e0b"/>
+  <text x="390" y="285" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="800">Rota Parlax</text>
+  <text x="390" y="360" fill="#18181b" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="8">WORLD TURIZM</text>
+  <text x="390" y="430" fill="#f59e0b" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Sakarya çıkışlı turlar ve özel organizasyonlar</text>
+</svg>

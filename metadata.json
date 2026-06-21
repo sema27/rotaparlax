@@ -1,0 +1,6 @@
+{
+  "name": "Rota Parlax World Turizm",
+  "description": "Sakarya çıkışlı günübirlik ve konaklamalı tur programları, belediye halk turları ve özel grup organizasyonları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
